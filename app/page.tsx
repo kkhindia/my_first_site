@@ -11,7 +11,9 @@ export default function Home() {
         preload
         className="h-auto w-48 rounded-2xl shadow-md"
       />
-      <h1 className="text-2xl font-semibold">안녕하세요 김기환입니다</h1>
+      <h1 className="text-2xl font-semibold">
+        안녕하세요 <span className="text-teal-600">김기환</span>입니다
+      </h1>
     </main>
   );
 }
