@@ -1,1 +1,42 @@
 @import "tailwindcss";
+
+:root {
+  --bg-paper: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-muted: #f2eee6;
+  --ink-primary: #141a1d;
+  --ink-secondary: #4c575d;
+  --accent-emerald: #0f4c4c;
+  --accent-emerald-dark: #0a3535;
+  --accent-brass: #b08d57;
+  --border-hairline: #e4ded3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family:
+    "Pretendard Variable",
+    "Pretendard",
+    "Apple SD Gothic Neo",
+    "Malgun Gothic",
+    "Noto Sans KR",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 76, 76, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 76, 76, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
