@@ -2,6 +2,7 @@ import Image from "next/image";
 import { CasesSection } from "@/components/CasesSection";
 import { ConsultationForm } from "@/components/ConsultationForm";
 import { Navbar } from "@/components/Navbar";
+import { QuickContactSection } from "@/components/QuickContactSection";
 import { ServicesSection } from "@/components/ServicesSection";
 import {
   HERO_PILLARS,
@@ -250,6 +251,8 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-[#e4ded3] bg-white py-10">
+        <QuickContactSection />
+
         <div className="mx-auto flex max-w-6xl flex-col justify-between gap-4 px-6 text-xs text-[#7c7365] sm:flex-row sm:items-center">
           <div>
             <p className="font-semibold text-[#141a1d]">
